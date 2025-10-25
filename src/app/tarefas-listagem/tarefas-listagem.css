@@ -1,0 +1,17 @@
+/* Exemplo de CSS para deixar o botão vermelho com contorno */
+.btn-outline-danger {
+    color: #dc3545; /* Cor vermelha do texto */
+    background-color: transparent; /* Fundo transparente */
+    border: 1px solid #dc3545; /* Contorno vermelho */
+    /* Adicione padding, border-radius e outros estilos se necessário */
+    padding: 0.25rem 0.5rem; /* Para simular o 'btn-sm' */
+    font-size: 0.875rem;
+    border-radius: 0.2rem;
+    cursor: pointer;
+}
+
+.btn-outline-danger:hover {
+    color: #fff; /* Texto branco ao passar o mouse */
+    background-color: #dc3545; /* Fundo vermelho ao passar o mouse */
+    border-color: #dc3545; /* Contorno vermelho ao passar o mouse */
+}
